@@ -1,0 +1,108 @@
+/* General Body */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+/* Container for Pages */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Card Style */
+.card {
+    background-color: #1e1e1e;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Headings */
+h1, h2 {
+    color: #ffcd00;
+}
+
+/* Inputs and Buttons */
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 1em;
+    outline: none;
+}
+input, select, textarea {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+button {
+    background-color: #00bfa5;
+    color: #121212;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #ffcd00;
+    color: #121212;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #2a2a2a;
+}
+th {
+    background-color: #1a1a1a;
+    color: #ffcd00;
+}
+td {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+button.delete {
+    background-color: #ff4444;
+    color: #fff;
+}
+button.delete:hover {
+    background-color: #ff6e6e;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    color: #888;
+    margin-top: 20px;
+}
+.footer-links {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+}
+.footer-links a {
+    margin: 5px 15px;
+    color: #ffcd00;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer-links a:hover {
+    color: #00bfa5;
+}
+
+/* Table Scroll */
+.table-container {
+    overflow-x: auto;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdi Najiib Muhamed - Premium Trading Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- About You -->
+  <div class="card about">
+    <h1>Abdi Najiib Muhamed</h1>
+    <p>Welcome to my personal trading dashboard! Here I journal all my trades, analyze the market, track my performance, and share insights from my trading journey. This platform helps me stay organized, disciplined, and ready for any market move.</p>
+  </div>
+
+  <!-- Starting Balance -->
+  <div class="card">
+    <h2>Set Your Starting Balance</h2>
+    <input type="number" id="startingBalance" placeholder="Enter starting balance" step="0.01">
+    <button onclick="saveStartingBalance()">Save Balance</button>
+    <p id="currentBalance" style="text-align:center; margin-top:8px;"></p>
+  </div>
+
+</div>
+
+<!-- Footer with links at bottom -->
+<footer>
+  <div class="footer-links">
+    <a href="journal.html">📔 My Journal</a>
+    <a href="chart.html">📊 My Charts</a>
+    <a href="analysis.html">📰 Market Analysis</a>
+  </div>
+  <p>© 2025 Abdi Najiib Muhamed</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", ()=>{
+  const balance = parseFloat(localStorage.getItem("startingBalance") || "1000");
+  document.getElementById("startingBalance").value = balance;
+  document.getElementById("currentBalance").textContent = "Current Starting Balance: $" + balance.toFixed(2);
+});
+function saveStartingBalance(){
+  const val = parseFloat(document.getElementById("startingBalance").value);
+  if(isNaN(val) || val <=0){ alert("Enter a valid balance"); return; }
+  localStorage.setItem("startingBalance", val);
+  document.getElementById("currentBalance").textContent = "Current Starting Balance: $" + val.toFixed(2);
+  alert("Starting balance saved! Open the chart page to see it in action.");
+}
+</script>
+</body>
+</html>

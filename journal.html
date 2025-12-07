@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trade Journal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Trade Journal</h1>
+  <div class="card">
+    <input type="date" id="tradeDate">
+    <input type="text" id="symbol" placeholder="Symbol e.g. USD/CAD">
+    <select id="type">
+      <option value="Buy">Buy</option>
+      <option value="Sell">Sell</option>
+    </select>
+    <input type="number" id="size" placeholder="Lot size" step="0.01">
+    <input type="number" id="entry" placeholder="Entry price" step="0.01">
+    <input type="number" id="exit" placeholder="Exit price" step="0.01">
+    <textarea id="note" placeholder="Notes"></textarea>
+    <button onclick="addTrade()">Add Trade</button>
+  </div>
+
+  <div class="card table-container">
+    <table id="tradeTable">
+      <thead>
+        <tr>
+          <th>#</th><th>Date</th><th>Symbol</th><th>Type</th><th>Size</th><th>Entry</th><th>Exit</th><th>PnL</th><th>Cumulative</th><th>Note</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="chart.html">Charts</a>
+    <a href="analysis.html">Analysis</a>
+  </div>
+  <p>© 2025 Abdi Najiib Muhamed</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
